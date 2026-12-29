@@ -1,9 +1,9 @@
 {
-  "name": "verigate-site",
+  "name": "verigatex",
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "One-page website for VeriGate, with a blind 7-question approval test.",
+  "description": "One-page website for VeriGateX, with a blind 7-question approval test.",
   "license": "MIT",
   "author": "Shyam Sundar Patri",
   "scripts": {

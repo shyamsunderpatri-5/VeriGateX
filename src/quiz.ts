@@ -75,7 +75,7 @@ export function buildResultText(
   pageUrl: string,
 ): string {
   const result = RESULTS[outcome];
-  const lines: string[] = [`VeriGate test: ${result.lead} ${result.body}`, ""];
+  const lines: string[] = [`VeriGateX test: ${result.lead} ${result.body}`, ""];
 
   for (const question of QUESTIONS) {
     const id: QuestionId = question.id;

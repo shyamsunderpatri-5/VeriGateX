@@ -1,6 +1,6 @@
-# VeriGate website
+# VeriGateX website
 
-One-page site for **VeriGate**, an open-source proof tool for access-control code.
+One-page site for **VeriGateX**, an open-source proof tool for access-control code.
 The main action is a blind 7-question approval test.
 
 - Stack: Vite + React + TypeScript + Tailwind CSS.
@@ -41,7 +41,7 @@ Quiz logic is in `src/quiz.ts`. Tests are in `src/quiz.test.ts`.
 `SITE_URL` in `src/content.ts` is a placeholder for now:
 
 ```ts
-export const SITE_URL = "https://verigate-site.pages.dev";
+export const SITE_URL = "https://verigatex.pages.dev";
 ```
 
 Change it to your real URL. Use no trailing slash. If the site is in a subpath, include that path, for example `https://your-name.github.io/verigate-site`.

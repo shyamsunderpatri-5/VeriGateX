@@ -11,7 +11,7 @@ export function Header() {
         <a
           href="#top"
           className="order-1 flex items-center gap-2.5 no-underline"
-          aria-label="VeriGate home"
+          aria-label="VeriGateX home"
         >
           <GateMark className="h-9 w-9 shrink-0" />
           <span className="text-[25px] font-extrabold leading-none tracking-tight text-asphalt">

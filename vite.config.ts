@@ -10,7 +10,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
     {
-      name: "verigate-site-url",
+      name: "verigatex-site-url",
       transformIndexHtml(html) {
         return html.replaceAll("__SITE_URL__", SITE_URL.replace(/\/+$/, ""));
       },

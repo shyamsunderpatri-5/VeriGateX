@@ -8,16 +8,16 @@
 // https://your-name.github.io/verigate-site), include that path too.
 // This URL is used for the share links. The same value fills the Open Graph
 // and X card tags in index.html when the site builds (see vite.config.ts).
-export const SITE_URL = "https://verigate-site.pages.dev";
+export const SITE_URL = "https://verigatex.pages.dev";
 
 export const LINKS = {
-  repo: "https://github.com/shyamsunderpatri-5/verigate-prototype",
-  issues: "https://github.com/shyamsunderpatri-5/verigate-prototype/issues",
+  repo: "https://github.com/shyamsunderpatri-5/VeriGateX",
+  issues: "https://github.com/shyamsunderpatri-5/VeriGateX/issues",
   dafny: "https://github.com/dafny-lang/dafny/releases/tag/v4.11.0",
 };
 
 export const UI = {
-  siteName: "VeriGate",
+  siteName: "VeriGateX",
   skipLink: "Skip to main content",
   githubButton: "GitHub",
   copy: "Copy",
@@ -32,9 +32,9 @@ export const NAV_LINKS = [
 ];
 
 export const HERO = {
-  headline: "The proof is only as good as the rule.",
-  highlight: "the rule.",
-  text: "AI writes your access-control code. VeriGate proves the code follows your rules. But what if a rule is wrong? Answer 7 questions and see if you catch it.",
+  headline: "VeriGateX —",
+  highlight: "—",
+  text: "Formal proofs for AI-generated access control. Verify the rule before you trust the code.",
   primaryCta: "Take the 1-minute test",
   secondaryCta: "View on GitHub",
   label: "Phase 1 prototype. Open source, MIT.",
@@ -154,7 +154,7 @@ export const RESULTS: Record<
 > = {
   "slow-down": {
     lead: "Slow down.",
-    body: "You missed a question with an obvious answer. In VeriGate's planned approval screen, that would stop the approval.",
+    body: "You missed a question with an obvious answer. In VeriGateX's planned approval screen, that would stop the approval.",
     shareKey: "other",
     barrierLabel: "Barrier down: the approval stops.",
   },
@@ -211,8 +211,8 @@ export const ANSWER_TABLE = {
 };
 
 export const SHARE = {
-  caught: "I caught the wrong rule in VeriGate's 7-question test. Can you?",
-  other: "A wrong access rule almost got past me in VeriGate's 7-question test. Can you catch it?",
+  caught: "I caught the wrong rule in VeriGateX's 7-question test. Can you?",
+  other: "A wrong access rule almost got past me in VeriGateX's 7-question test. Can you catch it?",
 };
 
 export const RESULT_ACTIONS = {
@@ -365,7 +365,7 @@ export const NEXT = {
     },
     {
       label: "Later, if people find it useful:",
-      text: "pricing rules and an MCP server, so AI agents can call VeriGate.",
+      text: "pricing rules and an MCP server, so AI agents can call VeriGateX.",
     },
   ],
 };
